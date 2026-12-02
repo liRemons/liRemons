@@ -1,11 +1,3 @@
-<!--
-替换清单（改完这几处就可以直接推）：
-1. 个人主页已接 remons.cn，若以后换域名记得同步顶部徽章
-2. npm 包名 → 搜 "npm/v/"，若尚未发布就删掉该徽章
-3. 线上作品的描述与 formatter-data / create-app-cli 的说明 → 搜 "TODO"
-4. 确认仓库名大小写 → 当前统一用小写，若真实仓库是 PascalCase 请全局替换
--->
-
 <div align="center">
 
 # 你好，我是 Remons 👋
