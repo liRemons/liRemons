@@ -22,16 +22,17 @@
 
 - 🧩 维护 **remons-components** —— 基于 antd 封装的易用组件库，已发布并持续迭代
 - 🤖 用 **Python + LangChain** 做 AI 投研分析 Agent，已上线 [投资报告生成 Agent](https://remons.cn/equity-draft)
+- 🗂 自建 **RAG 知识库问答**，已上线 [ragkb.remons.cn](https://ragkb.remons.cn)
 - 📦 基于 **webpack 5** 做静态文件打包器，把微前端接入成本压到最低（iframe 方案）
 - 🌱 正在探索 **wujie / micro-app**，搭建个人微前端项目
 
 ## 线上作品
 
-**[投资报告生成 Agent](https://remons.cn/equity-draft)** · Python + LangChain
+| 作品 | 技术 | 说明 | 入口 |
+| :--- | :--- | :--- | :--- |
+| **投资报告生成 Agent** | Python · LangChain | 输入标的，由 Agent 自动产出结构化投研报告 | [在线体验](https://remons.cn/equity-draft) |
+| **知识库问答** | React · RAG | 自建知识库，文档入库后直接对话检索 | [在线体验](https://ragkb.remons.cn) |
 
-输入标的，由 Agent 自动产出结构化投研报告。<!-- TODO: 补一句你自己最想强调的能力（数据源/流式输出/图表等），我没有实测页面功能，不敢替你写 -->
-
-[![在线体验](https://img.shields.io/badge/在线体验-equity--draft-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://remons.cn/equity-draft)
 [![更多工具](https://img.shields.io/badge/更多工具-remons.cn-6e7781?style=for-the-badge)](https://remons.cn)
 
 ## 开源项目
